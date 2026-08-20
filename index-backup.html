@@ -1,0 +1,433 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>RunOnline | Run Anywhere. Belong Everywhere.</title>
+
+  <meta
+    name="description"
+    content="RunOnline is a global running community connecting runners of every experience level."
+  >
+
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+  <header class="navbar">
+    <a href="/" class="brand">RUNONLINE</a>
+
+    <nav>
+      <a href="#communities">Communities</a>
+      <a
+        href="https://www.strava.com/clubs/2306575"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        Strava
+      </a>
+
+      <button class="nav-button" onclick="startOnboarding()">
+        Join
+      </button>
+    </nav>
+  </header>
+
+
+  <main>
+
+    <section class="hero">
+
+      <div class="hero-content">
+
+        <p class="eyebrow">
+          THE RUNNING COMMUNITY FOR EVERYONE
+        </p>
+
+        <h1>
+          Run anywhere.<br>
+          Belong everywhere.
+        </h1>
+
+        <p class="hero-description">
+          Find runners at your level, chase goals together,
+          share the miles and learn from runners around the world.
+        </p>
+
+        <div class="button-group">
+
+          <button
+            class="btn btn-primary"
+            onclick="startOnboarding()"
+          >
+            Find Your Running Group
+          </button>
+
+          <a
+            href="https://www.strava.com/clubs/2306575"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn btn-secondary"
+          >
+            Join Our Strava
+          </a>
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <section class="section intro-section">
+
+      <p class="eyebrow">RUN TOGETHER</p>
+
+      <h2>
+        You don't have to run alone.
+      </h2>
+
+      <p>
+        RunOnline connects runners based on where they are
+        today — not where they think they're supposed to be.
+      </p>
+
+      <p>
+        Whether you're working toward your first continuous mile,
+        your first 5K, 26.2 miles or something far beyond it,
+        there's a community here for you.
+      </p>
+
+    </section>
+
+
+    <section class="section" id="communities">
+
+      <p class="eyebrow">YOUR COMMUNITY</p>
+
+      <h2>
+        Find runners chasing the same thing.
+      </h2>
+
+      <div class="community-grid">
+
+        <article class="community-card">
+          <span>🌱</span>
+          <h3>Getting Started</h3>
+          <p>
+            Learn to run, become consistent and build your foundation.
+          </p>
+        </article>
+
+
+        <article class="community-card">
+          <span>🏃</span>
+          <h3>5K</h3>
+          <p>
+            Your first 3.1 miles or your fastest.
+          </p>
+        </article>
+
+
+        <article class="community-card">
+          <span>⚡</span>
+          <h3>10K</h3>
+          <p>
+            Build endurance, strength and speed.
+          </p>
+        </article>
+
+
+        <article class="community-card">
+          <span>🔥</span>
+          <h3>Half Marathon</h3>
+          <p>
+            Train together for 13.1.
+          </p>
+        </article>
+
+
+        <article class="community-card">
+          <span>🏅</span>
+          <h3>Marathon</h3>
+          <p>
+            Long runs, race prep and the road to 26.2.
+          </p>
+        </article>
+
+
+        <article class="community-card">
+          <span>⛰️</span>
+          <h3>Ultra</h3>
+          <p>
+            Go beyond the marathon.
+          </p>
+        </article>
+
+
+        <article class="community-card">
+          <span>🏊🚴🏃</span>
+          <h3>Triathlon</h3>
+          <p>
+            Swim. Bike. Run. Repeat.
+          </p>
+        </article>
+
+      </div>
+
+    </section>
+
+
+    <section class="section experience-section">
+
+      <p class="eyebrow">SEE EVERYTHING</p>
+
+      <h2>
+        Your group is home.<br>
+        The whole running world is yours.
+      </h2>
+
+      <p>
+        Start in the community that best fits your experience
+        and goals while still being able to explore every other
+        RunOnline community.
+      </p>
+
+      <p>
+        Someone training for their first 5K can see how
+        marathon runners train. Marathon runners can encourage
+        new runners getting through their first mile.
+      </p>
+
+    </section>
+
+  </main>
+
+
+  <div id="onboarding" class="onboarding">
+
+    <div class="onboarding-box">
+
+      <button
+        class="close-button"
+        onclick="closeOnboarding()"
+        aria-label="Close"
+      >
+        ×
+      </button>
+
+
+      <div class="progress">
+        <div id="progressBar" class="progress-bar"></div>
+      </div>
+
+
+      <section class="question active" id="question1">
+
+        <p class="eyebrow">QUESTION 1 OF 4</p>
+
+        <h2>
+          What's your running experience?
+        </h2>
+
+        <p class="question-copy">
+          There are no wrong answers. We're finding the
+          best starting community for you.
+        </p>
+
+        <button class="answer" onclick="selectExperience('new')">
+          I'm brand new to running
+        </button>
+
+        <button class="answer" onclick="selectExperience('beginner')">
+          I've started running recently
+        </button>
+
+        <button class="answer" onclick="selectExperience('intermediate')">
+          I've been running consistently
+        </button>
+
+        <button class="answer" onclick="selectExperience('experienced')">
+          I'm an experienced runner
+        </button>
+
+      </section>
+
+
+      <section class="question" id="question2">
+
+        <p class="eyebrow">QUESTION 2 OF 4</p>
+
+        <h2>
+          What's your weekly mileage?
+        </h2>
+
+        <button class="answer" onclick="selectMileage(0)">
+          Not running consistently yet
+        </button>
+
+        <button class="answer" onclick="selectMileage(5)">
+          1–10 miles
+        </button>
+
+        <button class="answer" onclick="selectMileage(15)">
+          10–20 miles
+        </button>
+
+        <button class="answer" onclick="selectMileage(27)">
+          20–35 miles
+        </button>
+
+        <button class="answer" onclick="selectMileage(42)">
+          35–50 miles
+        </button>
+
+        <button class="answer" onclick="selectMileage(55)">
+          50+ miles
+        </button>
+
+      </section>
+
+
+      <section class="question" id="question3">
+
+        <p class="eyebrow">QUESTION 3 OF 4</p>
+
+        <h2>
+          What's your longest recent run?
+        </h2>
+
+        <button class="answer" onclick="selectLongest(0)">
+          I haven't started yet
+        </button>
+
+        <button class="answer" onclick="selectLongest(1)">
+          Under 2 miles
+        </button>
+
+        <button class="answer" onclick="selectLongest(3)">
+          2–4 miles
+        </button>
+
+        <button class="answer" onclick="selectLongest(5)">
+          4–6 miles
+        </button>
+
+        <button class="answer" onclick="selectLongest(8)">
+          6–10 miles
+        </button>
+
+        <button class="answer" onclick="selectLongest(12)">
+          10+ miles
+        </button>
+
+      </section>
+
+
+      <section class="question" id="question4">
+
+        <p class="eyebrow">QUESTION 4 OF 4</p>
+
+        <h2>
+          What are you chasing?
+        </h2>
+
+        <button class="answer" onclick="selectGoal('starter')">
+          Build a running habit
+        </button>
+
+        <button class="answer" onclick="selectGoal('5k')">
+          5K
+        </button>
+
+        <button class="answer" onclick="selectGoal('10k')">
+          10K
+        </button>
+
+        <button class="answer" onclick="selectGoal('half')">
+          Half Marathon
+        </button>
+
+        <button class="answer" onclick="selectGoal('marathon')">
+          Marathon
+        </button>
+
+        <button class="answer" onclick="selectGoal('ultra')">
+          Ultra
+        </button>
+
+        <button class="answer" onclick="selectGoal('triathlon')">
+          Triathlon
+        </button>
+
+        <button class="answer" onclick="selectGoal('general')">
+          I just love running
+        </button>
+
+      </section>
+
+
+      <section class="question result-screen" id="results">
+
+        <p class="eyebrow">
+          YOUR RUNONLINE COMMUNITY
+        </p>
+
+        <div class="result-icon">
+          🏃
+        </div>
+
+        <h2 id="result-title">
+          Your Group
+        </h2>
+
+        <p id="result-description" class="question-copy"></p>
+
+        <a
+          href="pages/dashboard.html"
+          class="btn btn-primary full-button"
+        >
+          Enter RunOnline
+        </a>
+
+        <a
+          href="https://www.strava.com/clubs/2306575"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="btn btn-secondary full-button"
+        >
+          Join RunOnline on Strava
+        </a>
+
+        <button
+          class="text-button"
+          onclick="closeOnboarding()"
+        >
+          Explore all communities
+        </button>
+
+      </section>
+
+    </div>
+
+  </div>
+
+
+  <footer>
+
+    <strong>RUNONLINE</strong>
+
+    <p>
+      Run anywhere. Belong everywhere.
+    </p>
+
+  </footer>
+
+
+  <script src="js/onboarding.js"></script>
+
+</body>
+</html>

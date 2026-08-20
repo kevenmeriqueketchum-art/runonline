@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+
+  <meta
+    name="viewport"
+    content="width=device-width, initial-scale=1.0"
+  >
+
+  <title>Join RunOnline</title>
+
+  <link
+    rel="stylesheet"
+    href="../css/auth.css"
+  >
+</head>
+
+<body>
+
+  <main class="auth-page">
+
+    <a
+      href="../index.html"
+      class="brand"
+    >
+      RUNONLINE
+    </a>
+
+
+    <section class="auth-card">
+
+      <p class="eyebrow">
+        RUN ANYWHERE. BELONG EVERYWHERE.
+      </p>
+
+      <h1 id="authTitle">
+        Create your account.
+      </h1>
+
+      <p
+        id="authSubtitle"
+        class="subtitle"
+      >
+        Your running community starts here.
+      </p>
+
+
+      <form id="authForm">
+
+        <div
+          id="signupFields"
+          class="signup-fields"
+        >
+
+          <label>
+            Display name
+
+            <input
+              id="displayName"
+              type="text"
+              placeholder="Your name"
+            >
+          </label>
+
+
+          <label>
+            Username
+
+            <input
+              id="username"
+              type="text"
+              placeholder="runner123"
+            >
+          </label>
+
+        </div>
+
+
+        <label>
+          Email
+
+          <input
+            id="email"
+            type="email"
+            placeholder="you@example.com"
+            required
+          >
+        </label>
+
+
+        <label>
+          Password
+
+          <input
+            id="password"
+            type="password"
+            minlength="6"
+            placeholder="••••••••"
+            required
+          >
+        </label>
+
+
+        <button
+          type="submit"
+          id="submitButton"
+          class="primary-button"
+        >
+          Create Account
+        </button>
+
+      </form>
+
+
+      <p
+        id="authMessage"
+        class="message"
+      ></p>
+
+
+      <button
+        id="switchMode"
+        class="switch-button"
+      >
+        Already have an account? Log in
+      </button>
+
+    </section>
+
+  </main>
+
+
+  <script
+    src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"
+  ></script>
+
+  <script src="../js/supabase.js"></script>
+  <script src="../js/auth.js"></script>
+
+</body>
+
+</html>

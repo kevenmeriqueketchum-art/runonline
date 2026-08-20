@@ -1,0 +1,804 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+  <meta charset="UTF-8">
+
+  <meta
+    name="viewport"
+    content="width=device-width, initial-scale=1.0"
+  >
+
+  <title>RunOnline</title>
+
+  <link
+    rel="stylesheet"
+    href="../css/dashboard.css"
+  >
+
+</head>
+
+
+<body>
+
+<header class="app-header">
+
+  <a href="../index.html" class="app-logo">
+    RUNONLINE
+  </a>
+
+  <div class="avatar">
+    R
+  </div>
+
+</header>
+
+
+<main class="app">
+
+
+<!-- HOME -->
+
+<section
+  id="homeScreen"
+  class="screen active"
+>
+
+  <p class="small-label">
+    YOUR RUNONLINE
+  </p>
+
+  <h1>
+    Ready for another mile?
+  </h1>
+
+  <div
+    class="group-pill"
+    id="runnerGroup"
+  >
+    Your Running Community
+  </div>
+
+
+  <article class="progress-card">
+
+    <div class="card-top">
+
+      <div>
+
+        <p class="small-label">
+          YOUR MILES THIS WEEK
+        </p>
+
+        <h2 id="currentMileage">
+          0.00 miles
+        </h2>
+
+      </div>
+
+
+      <div>
+
+        <p class="small-label">
+          COMMUNITY FOCUS
+        </p>
+
+        <strong id="weeklyGoal">
+          Stay consistent
+        </strong>
+
+      </div>
+
+    </div>
+
+
+    <p class="muted mileage-note">
+
+      Miles logged through RunOnline
+      will appear here.
+
+    </p>
+
+  </article>
+
+
+  <h2 class="section-title">
+    This week's challenge
+  </h2>
+
+
+  <article class="challenge-card">
+
+    <span class="challenge-icon">
+      🔥
+    </span>
+
+
+    <div>
+
+      <p class="small-label">
+        COMMUNITY CHALLENGE
+      </p>
+
+      <h3 id="challengeTitle">
+        Weekly Challenge
+      </h3>
+
+      <p
+        class="muted"
+        id="challengeDescription"
+      >
+      </p>
+
+      <p class="challenge-target">
+
+        Goal:
+        <strong id="challengeTarget">
+          Stay consistent
+        </strong>
+
+      </p>
+
+    </div>
+
+  </article>
+
+
+  <div class="section-heading">
+
+    <h2>
+      RunOnline is growing.
+    </h2>
+
+  </div>
+
+
+  <article class="post">
+
+    <div class="post-header">
+
+      <div class="profile-circle">
+        R
+      </div>
+
+      <div>
+
+        <strong>
+          Welcome to RunOnline
+        </strong>
+
+        <p class="muted">
+          Community announcement
+        </p>
+
+      </div>
+
+    </div>
+
+
+    <p class="post-text">
+
+      RunOnline is being built as a global
+      community where runners can find people
+      at their level while still learning from
+      everyone ahead of them.
+
+    </p>
+
+
+    <div class="run-summary">
+
+      🏃 Run anywhere.
+      Belong everywhere.
+
+    </div>
+
+  </article>
+
+
+  <div class="section-heading">
+
+    <h2>
+      Connect beyond RunOnline
+    </h2>
+
+  </div>
+
+
+  <a
+    class="external-community-card"
+    href="https://www.strava.com/clubs/2306575"
+    target="_blank"
+    rel="noopener noreferrer"
+  >
+
+    <span>🏃</span>
+
+    <div>
+
+      <strong>
+        RunOnline on Strava
+      </strong>
+
+      <p>
+        Join the official RunOnline Strava Club.
+      </p>
+
+    </div>
+
+  </a>
+
+
+  <div class="external-community-card disabled">
+
+    <span>💬</span>
+
+    <div>
+
+      <strong>
+        RunOnline Discord
+      </strong>
+
+      <p>
+        Coming soon.
+      </p>
+
+    </div>
+
+  </div>
+
+
+</section>
+
+
+
+<!-- CALENDAR -->
+
+<section
+  id="calendarScreen"
+  class="screen"
+>
+
+  <p class="small-label">
+    RUNONLINE CALENDAR
+  </p>
+
+  <h1>
+    Run together.
+  </h1>
+
+
+  <article class="calendar-event">
+
+    <span>7D</span>
+
+    <div>
+
+      <strong>
+        Weekly Community Challenge
+      </strong>
+
+      <p class="muted">
+        Your challenge refreshes each week.
+      </p>
+
+    </div>
+
+  </article>
+
+
+  <article class="calendar-event">
+
+    <span>🌎</span>
+
+    <div>
+
+      <strong>
+        Global RunOnline Events
+      </strong>
+
+      <p class="muted">
+        Virtual community runs are coming soon.
+      </p>
+
+    </div>
+
+  </article>
+
+
+  <article class="calendar-event">
+
+    <span>🏁</span>
+
+    <div>
+
+      <strong>
+        Community Race Calendar
+      </strong>
+
+      <p class="muted">
+        Race listings and community events
+        are coming soon.
+      </p>
+
+    </div>
+
+  </article>
+
+
+</section>
+
+
+
+<!-- LOG RUN -->
+
+<section
+  id="logScreen"
+  class="screen"
+>
+
+  <p class="small-label">
+    LOG A RUN
+  </p>
+
+  <h1>
+    Add today's miles.
+  </h1>
+
+
+  <form
+    id="runForm"
+    class="run-form"
+  >
+
+
+    <label>
+
+      Distance
+
+      <div class="input-row">
+
+        <input
+          id="distanceInput"
+          type="number"
+          step="0.01"
+          min="0"
+          placeholder="3.10"
+          required
+        >
+
+        <span>
+          miles
+        </span>
+
+      </div>
+
+    </label>
+
+
+    <label>
+
+      Time
+
+      <input
+        id="timeInput"
+        type="text"
+        placeholder="00:31:42"
+      >
+
+    </label>
+
+
+    <label>
+
+      How did it feel?
+
+      <div class="feeling-row">
+
+        <button type="button">
+          😩
+        </button>
+
+        <button type="button">
+          😐
+        </button>
+
+        <button type="button">
+          🙂
+        </button>
+
+        <button type="button">
+          😄
+        </button>
+
+        <button type="button">
+          🔥
+        </button>
+
+      </div>
+
+    </label>
+
+
+    <label>
+
+      Notes
+
+      <textarea
+        id="runNotes"
+        placeholder="How did the run go?"
+      ></textarea>
+
+    </label>
+
+
+    <label>
+
+      Share with
+
+      <select id="shareSelect">
+
+        <option>
+          My group
+        </option>
+
+        <option>
+          All RunOnline
+        </option>
+
+        <option>
+          Private
+        </option>
+
+      </select>
+
+    </label>
+
+
+    <button
+      type="submit"
+      class="save-run"
+    >
+      Save Run
+    </button>
+
+
+  </form>
+
+
+  <p
+    id="runSavedMessage"
+    class="saved-message"
+  ></p>
+
+
+</section>
+
+
+
+<!-- MY GROUP -->
+
+<section
+  id="groupScreen"
+  class="screen"
+>
+
+  <p class="small-label">
+    YOUR COMMUNITY
+  </p>
+
+
+  <h1 id="groupTitle">
+    Your Running Community
+  </h1>
+
+
+  <p
+    class="group-description"
+    id="groupDescription"
+  >
+  </p>
+
+
+  <div class="group-stats">
+
+
+    <div>
+
+      <strong id="groupWeeklyGoal">
+        Stay consistent
+      </strong>
+
+      <span>
+        Weekly focus
+      </span>
+
+    </div>
+
+
+    <div>
+
+      <strong>
+        Building
+      </strong>
+
+      <span>
+        Community status
+      </span>
+
+    </div>
+
+
+  </div>
+
+
+  <article class="group-info-card">
+
+    <p class="small-label">
+      WHERE YOU'RE HEADED
+    </p>
+
+    <h3 id="nextStep">
+      Keep building.
+    </h3>
+
+  </article>
+
+
+  <div class="chat-box">
+
+
+    <article>
+
+      <strong>
+        Group chat coming soon
+      </strong>
+
+      <p>
+
+        Once RunOnline accounts and the database
+        are connected, this will become the live
+        conversation for your running group.
+
+      </p>
+
+    </article>
+
+
+  </div>
+
+
+  <div class="message-box">
+
+    <input
+      type="text"
+      placeholder="Group chat coming soon..."
+      disabled
+    >
+
+    <button disabled>
+      Send
+    </button>
+
+  </div>
+
+
+</section>
+
+
+
+<!-- EXPLORE -->
+
+<section
+  id="exploreScreen"
+  class="screen"
+>
+
+  <p class="small-label">
+    EXPLORE RUNONLINE
+  </p>
+
+  <h1>
+    See where running can take you.
+  </h1>
+
+
+  <p class="explore-intro">
+
+    Your assigned group is your starting point,
+    not a restriction. Explore every community
+    and learn from runners working toward
+    different goals.
+
+  </p>
+
+
+  <div class="explore-grid">
+
+
+    <article>
+
+      <span>🌱</span>
+
+      <h3>
+        Getting Started
+      </h3>
+
+      <p>
+        Build consistency and learn to run.
+      </p>
+
+    </article>
+
+
+    <article>
+
+      <span>🏃</span>
+
+      <h3>
+        5K
+      </h3>
+
+      <p>
+        Build toward 3.1 miles.
+      </p>
+
+    </article>
+
+
+    <article>
+
+      <span>⚡</span>
+
+      <h3>
+        10K
+      </h3>
+
+      <p>
+        Move beyond the 5K toward 6.2.
+      </p>
+
+    </article>
+
+
+    <article>
+
+      <span>🔥</span>
+
+      <h3>
+        Half Marathon
+      </h3>
+
+      <p>
+        Build toward 13.1 miles.
+      </p>
+
+    </article>
+
+
+    <article>
+
+      <span>🏅</span>
+
+      <h3>
+        Marathon
+      </h3>
+
+      <p>
+        The road to 26.2.
+      </p>
+
+    </article>
+
+
+    <article>
+
+      <span>⛰️</span>
+
+      <h3>
+        Ultra
+      </h3>
+
+      <p>
+        Beyond the marathon.
+      </p>
+
+    </article>
+
+
+    <article>
+
+      <span>🏊🚴🏃</span>
+
+      <h3>
+        Triathlon
+      </h3>
+
+      <p>
+        Run while balancing swim and bike.
+      </p>
+
+    </article>
+
+
+  </div>
+
+
+</section>
+
+
+</main>
+
+
+
+<nav class="bottom-nav">
+
+
+  <button
+    onclick="showScreen('homeScreen')"
+    class="nav-item active"
+  >
+
+    <span>⌂</span>
+
+    Home
+
+  </button>
+
+
+  <button
+    onclick="showScreen('calendarScreen')"
+    class="nav-item"
+  >
+
+    <span>▣</span>
+
+    Calendar
+
+  </button>
+
+
+  <button
+    onclick="showScreen('logScreen')"
+    class="log-button"
+  >
+
+    <span>+</span>
+
+  </button>
+
+
+  <button
+    onclick="showScreen('groupScreen')"
+    class="nav-item"
+  >
+
+    <span>●</span>
+
+    My Group
+
+  </button>
+
+
+  <button
+    onclick="showScreen('exploreScreen')"
+    class="nav-item"
+  >
+
+    <span>◎</span>
+
+    Explore
+
+  </button>
+
+
+</nav>
+
+
+<script src="../js/dashboard.js"></script>
+
+
+</body>
+
+</html>
