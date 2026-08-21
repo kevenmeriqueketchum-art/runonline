@@ -100,6 +100,34 @@
 
     </p>
 
+    <div class="personal-goal-box">
+
+      <div>
+        <p class="small-label">
+          RECOMMENDED WEEKLY TARGET
+        </p>
+
+        <strong id="personalGoalDisplay">
+          Calculating...
+        </strong>
+      </div>
+
+    </div>
+
+    <div class="personal-goal-progress">
+
+      <div
+        id="personalGoalProgressBar"
+        class="personal-goal-progress-bar"
+      ></div>
+
+    </div>
+
+    <p
+      id="personalGoalStatus"
+      class="muted"
+    ></p>
+
   </article>
 
 
@@ -195,6 +223,23 @@
     </div>
 
   </article>
+
+
+  <div class="section-heading">
+
+    <h2>
+      Recent runs
+    </h2>
+
+  </div>
+
+  <div id="recentRuns">
+
+    <p class="muted">
+      Your recent runs will appear here.
+    </p>
+
+  </div>
 
 
   <div class="section-heading">
@@ -385,6 +430,7 @@
         id="timeInput"
         type="text"
         placeholder="00:31:42"
+        required
       >
 
     </label>
@@ -731,6 +777,140 @@
 </main>
 
 
+<section
+  id="profileScreen"
+  class="screen"
+>
+
+  <div class="screen-header">
+
+    <button
+      type="button"
+      class="back-button"
+      onclick="showScreen('homeScreen')"
+    >
+      ←
+    </button>
+
+    <div>
+      <p class="small-label">
+        YOUR ACCOUNT
+      </p>
+
+      <h1>
+        Profile
+      </h1>
+    </div>
+
+  </div>
+
+
+  <div class="profile-hero">
+
+    <div
+      id="profileAvatar"
+      class="profile-avatar"
+    >
+      R
+    </div>
+
+    <div>
+      <h2 id="profileDisplayName">
+        Runner
+      </h2>
+
+      <p
+        id="profileUsername"
+        class="muted"
+      >
+        @runner
+      </p>
+    </div>
+
+  </div>
+
+
+  <div class="profile-card">
+
+    <p class="small-label">
+      RUNNING COMMUNITY
+    </p>
+
+    <h3 id="profileGroup">
+      Loading...
+    </h3>
+
+  </div>
+
+
+  <div class="profile-grid">
+
+    <div class="profile-stat">
+
+      <p class="small-label">
+        EXPERIENCE
+      </p>
+
+      <strong id="profileExperience">
+        —
+      </strong>
+
+    </div>
+
+    <div class="profile-stat">
+
+      <p class="small-label">
+        GOAL
+      </p>
+
+      <strong id="profileGoal">
+        —
+      </strong>
+
+    </div>
+
+  </div>
+
+
+  <div class="profile-grid">
+
+    <div class="profile-stat">
+
+      <p class="small-label">
+        WEEKLY TARGET
+      </p>
+
+      <strong id="profileWeeklyTarget">
+        —
+      </strong>
+
+    </div>
+
+    <div class="profile-stat">
+
+      <p class="small-label">
+        TOTAL MILES
+      </p>
+
+      <strong id="profileTotalMiles">
+        0.00
+      </strong>
+
+    </div>
+
+  </div>
+
+
+  <button
+    type="button"
+    class="logout-button"
+    onclick="logoutRunner()"
+  >
+    Log Out
+  </button>
+
+</section>
+
 
 <nav class="bottom-nav">
 
@@ -796,6 +976,8 @@
 </nav>
 
 
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="../js/supabase.js"></script>
 <script src="../js/dashboard.js"></script>
 
 
